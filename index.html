@@ -455,6 +455,48 @@
         </div>
     </div>
 
+<!-- SmartList 雲端購物清單 -->
+<section id="cloud-lists-section" class="cloud-section">
+
+  <div class="cloud-header">
+
+    <div>
+      <h2>☁️ 雲端購物清單</h2>
+      <p>資料來源：Google Sheets</p>
+    </div>
+
+    <button id="cloud-refresh-btn"
+            class="cloud-refresh-btn"
+            type="button">
+      ↻ 重新整理
+    </button>
+
+  </div>
+
+  <div id="cloud-lists-container"
+       class="cloud-lists-container">
+  </div>
+
+  <p id="cloud-lists-status"
+     class="cloud-lists-status"
+     role="status"
+     aria-live="polite">
+    正在讀取雲端資料...
+  </p>
+
+</section>
+
     <script src="js/app.js"></script>
+    <script src="js/api.js"></script>
+
+<!-- SmartList 後端連線狀態 -->
+<div id="gas-status" class="gas-status connecting"
+     role="status" aria-live="polite">
+  <span class="gas-status-dot"></span>
+  <span id="gas-status-text">
+    正在連接 GAS 後端...
+  </span>
+</div>
+
 </body>
 </html>
