@@ -6,7 +6,10 @@
 const SMARTLIST_GAS_URL =
   "https://script.google.com/macros/s/AKfycbzicBQgqQaclfx7smsklzO1m-wLgwDyHN8D9tP4k9GBbkuL8iHMAC8uiULHkjOaO5RO/exec";
 
-
+// ==============================
+// SmartList GAS API 整合
+// V1.2 連線優化版
+// ==============================
 // 更新網頁連線狀態
 function updateGasStatus(status, message) {
   const statusBox = document.getElementById("gas-status");
@@ -39,7 +42,7 @@ async function testSmartListAPI() {
 
   const timeout = setTimeout(function () {
     controller.abort();
-  }, 20000);
+  }, 60000);
 
   try {
 
